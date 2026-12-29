@@ -43,9 +43,9 @@ In production. Install it today.
 | **VS Code, Cursor and Windsurf** | Automatic tracking from the editor, with AI attribution that only fires when an assistant wrote the edit. |
 | **Claude Code** | Time, token counts and assistant-written lines, from the terminal, the desktop app, any editor and cloud sessions. |
 | **Codex and Gemini CLI** | Time, tokens and the lines each assistant wrote, read from the sessions Codex and Gemini CLI keep on your machine, like Claude Code's. |
-| **Dependafeed** | Follow the npm packages your projects declare: releases with what breaks, deprecations and security advisories, and the upgrades to do first. You choose which emails you get. Opt in per project, free for 3; switching it off deletes what was stored. |
-| **Dependency check** | Paste a package.json or the address of a public GitHub repository, with no account, and see what is outdated, deprecated or affected by an advisory. |
-| **Upgrades explained** | What changes between two versions of an npm package: breaking changes, migration guides and advisories. On the package's page, in Dependafeed, or in Claude Code, which can do the upgrade with you. |
+| **Dependafeed** | Follow the npm packages your projects declare: releases with what breaks, deprecations and vulnerabilities, and the upgrades to do first. You choose which emails you get. Opt in per project, free for 3; switching it off deletes what was stored. |
+| **Dependency check** | Paste a package.json or the address of a public GitHub repository, with no account, and see what is outdated, deprecated or has a known vulnerability. |
+| **Upgrades explained** | What changes between two versions of an npm package: breaking changes, migration guides and vulnerabilities. On the package's page, in Dependafeed, or in Claude Code, which can do the upgrade with you. |
 | **Client share links** | A read-only report you choose the contents of, optionally PIN-protected. |
 | **Invoices, hourly and day rates** | Invoices from tracked time and billable manual entries, by the hour, by the day or for a fixed price in instalments, with your VAT or its legal mention. Numbered in the series you choose (prefix, year, next number), never billing a day twice, and an overview of what is billed, unpaid and left to bill. |
 | **Clients** | Who you bill, with legal name, SIREN or company number, VAT number, address and a default rate, imported from Qonto if you use it. |
